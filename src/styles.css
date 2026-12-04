@@ -250,7 +250,8 @@ h2 {
 }
 
 textarea,
-select {
+select,
+input[type="text"] {
     border: 1px solid var(--border-strong);
     border-radius: var(--radius);
     background: var(--surface);
@@ -278,16 +279,38 @@ textarea[readonly] {
     background: var(--subtle);
 }
 
-textarea[aria-invalid="true"] {
+textarea[aria-invalid="true"],
+input[aria-invalid="true"] {
     border-color: var(--danger);
 }
 
-textarea::placeholder {
+textarea::placeholder,
+input::placeholder {
     color: var(--muted);
 }
 
 select {
     padding: 0.3rem 0.5rem;
+}
+
+input[type="text"] {
+    min-width: 0;
+    padding: 0.5rem 0.75rem;
+    font-family: var(--mono);
+    font-size: 0.875rem;
+}
+
+.field.short {
+    max-width: 36rem;
+}
+
+.input-row {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.input-row input {
+    flex: 1;
 }
 
 input[type="radio"],

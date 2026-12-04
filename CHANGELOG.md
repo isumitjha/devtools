@@ -4,6 +4,10 @@ Notable changes to this project. The format follows [Keep a Changelog](https://k
 
 ## [Unreleased]
 
+### Added
+
+- Timestamp converter: Unix seconds, milliseconds, microseconds or nanoseconds and ISO 8601 dates, shown in UTC and any time zone.
+
 ## [0.1.0]
 
 ### Added
