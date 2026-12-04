@@ -3,6 +3,7 @@ import { Base64Tool } from "./tools/Base64Tool";
 import { HashTool } from "./tools/HashTool";
 import { JsonTool } from "./tools/JsonTool";
 import { JwtTool } from "./tools/JwtTool";
+import { TimestampTool } from "./tools/TimestampTool";
 import { ErrorBoundary } from "./ui";
 
 const REPOSITORY = "https://github.com/isumitjha/devtools";
@@ -38,6 +39,13 @@ const TOOLS = [
         summary:
             "SHA-1, SHA-256 and SHA-512 digests of text, computed by your browser's Web Crypto API.",
         Tool: HashTool,
+    },
+    {
+        id: "timestamp",
+        name: "Timestamp",
+        title: "Timestamp converter",
+        summary: "Convert Unix timestamps and ISO 8601 dates, and see them in any time zone.",
+        Tool: TimestampTool,
     },
 ] as const;
 

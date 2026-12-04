@@ -82,6 +82,12 @@ SHA-1, SHA-256 and SHA-512 of the text's UTF-8 bytes, from the browser's Web Cry
 
 `abc` gives the SHA-256 `ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad`, the same as `printf 'abc' | shasum -a 256`.
 
+### Timestamp converter
+
+Reads a Unix timestamp in seconds, milliseconds, microseconds or nanoseconds (told apart by size) or an ISO 8601 date, and shows it as Unix seconds and milliseconds, ISO 8601 in UTC, an HTTP date and the time in any time zone, with how long ago or how far ahead it is.
+
+`1767225600` is `2026-01-01T00:00:00.000Z`, which in `America/New_York` is Wednesday, December 31, 2025 at 7:00:00 PM EST.
+
 ## Run locally
 
 Requires Node.js 24 or newer.
@@ -118,7 +124,6 @@ Each tool is a module of pure functions in `src/tools/` with its tests next to i
 
 ## Roadmap
 
-- Unix timestamp converter with time zones
 - URL encoding and query string parser
 - UUID v4 and v7 generator
 
