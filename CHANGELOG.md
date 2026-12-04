@@ -8,6 +8,7 @@ Notable changes to this project. The format follows [Keep a Changelog](https://k
 
 - Timestamp converter: Unix seconds, milliseconds, microseconds or nanoseconds and ISO 8601 dates, shown in UTC and any time zone.
 - URL encoding and decoding of UTF-8 text, and a list of the decoded parameters in a query string.
+- UUID generator for random version 4 and time-ordered version 7 UUIDs.
 
 ## [0.1.0]
 
