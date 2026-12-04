@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta
+            http-equiv="Content-Security-Policy"
+            content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; worker-src 'none'; form-action 'none'; base-uri 'none'"
+        />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="color-scheme" content="light dark" />
+        <meta
+            name="description"
+            content="Developer utilities that run entirely in your browser. Nothing you paste is sent anywhere."
+        />
+        <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+        <title>devtools</title>
+    </head>
+    <body>
+        <noscript>devtools needs JavaScript; everything runs in your browser.</noscript>
+        <div id="root"></div>
+        <script type="module" src="/src/main.tsx"></script>
+    </body>
+</html>
