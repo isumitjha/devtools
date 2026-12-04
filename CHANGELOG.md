@@ -7,6 +7,7 @@ Notable changes to this project. The format follows [Keep a Changelog](https://k
 ### Added
 
 - Timestamp converter: Unix seconds, milliseconds, microseconds or nanoseconds and ISO 8601 dates, shown in UTC and any time zone.
+- URL encoding and decoding of UTF-8 text, and a list of the decoded parameters in a query string.
 
 ## [0.1.0]
 

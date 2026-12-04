@@ -4,6 +4,7 @@ import { HashTool } from "./tools/HashTool";
 import { JsonTool } from "./tools/JsonTool";
 import { JwtTool } from "./tools/JwtTool";
 import { TimestampTool } from "./tools/TimestampTool";
+import { UrlTool } from "./tools/UrlTool";
 import { ErrorBoundary } from "./ui";
 
 const REPOSITORY = "https://github.com/isumitjha/devtools";
@@ -46,6 +47,13 @@ const TOOLS = [
         title: "Timestamp converter",
         summary: "Convert Unix timestamps and ISO 8601 dates, and see them in any time zone.",
         Tool: TimestampTool,
+    },
+    {
+        id: "url",
+        name: "URL",
+        title: "URL encoding",
+        summary: "Percent-encode or decode text, and list the parameters of a URL's query string.",
+        Tool: UrlTool,
     },
 ] as const;
 
