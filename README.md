@@ -88,6 +88,12 @@ Reads a Unix timestamp in seconds, milliseconds, microseconds or nanoseconds (to
 
 `1767225600` is `2026-01-01T00:00:00.000Z`, which in `America/New_York` is Wednesday, December 31, 2025 at 7:00:00 PM EST.
 
+### URL encoding
+
+Percent-encodes text as UTF-8 for a query value or path segment, like `encodeURIComponent`, or decodes it again and points at a broken `%` sequence. The query parameter list takes a URL, a path or a bare query string and shows every name and value decoded, in order and including repeated names. In a URL it reads the query, and the fragment too when that holds parameters, as OAuth callbacks such as `/callback#access_token=…&state=…` do.
+
+`café au lait & more` encodes to `caf%C3%A9%20au%20lait%20%26%20more`, and `https://example.com/search?q=caf%C3%A9+au+lait&tag=a&tag=b` lists `q` = `café au lait`, `tag` = `a` and `tag` = `b`.
+
 ## Run locally
 
 Requires Node.js 24 or newer.
@@ -124,7 +130,6 @@ Each tool is a module of pure functions in `src/tools/` with its tests next to i
 
 ## Roadmap
 
-- URL encoding and query string parser
 - UUID v4 and v7 generator
 
 ## License
