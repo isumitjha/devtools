@@ -5,6 +5,7 @@ import { JsonTool } from "./tools/JsonTool";
 import { JwtTool } from "./tools/JwtTool";
 import { TimestampTool } from "./tools/TimestampTool";
 import { UrlTool } from "./tools/UrlTool";
+import { UuidTool } from "./tools/UuidTool";
 import { ErrorBoundary } from "./ui";
 
 const REPOSITORY = "https://github.com/isumitjha/devtools";
@@ -54,6 +55,13 @@ const TOOLS = [
         title: "URL encoding",
         summary: "Percent-encode or decode text, and list the parameters of a URL's query string.",
         Tool: UrlTool,
+    },
+    {
+        id: "uuid",
+        name: "UUID",
+        title: "UUID generator",
+        summary: "Generate random version 4 UUIDs or time-ordered version 7 UUIDs.",
+        Tool: UuidTool,
     },
 ] as const;
 

@@ -94,6 +94,15 @@ Percent-encodes text as UTF-8 for a query value or path segment, like `encodeURI
 
 `café au lait & more` encodes to `caf%C3%A9%20au%20lait%20%26%20more`, and `https://example.com/search?q=caf%C3%A9+au+lait&tag=a&tag=b` lists `q` = `café au lait`, `tag` = `a` and `tag` = `b`.
 
+### UUID generator
+
+Generates 1 to 100 UUIDs at a time from `crypto.getRandomValues`: random version 4, or version 7 as defined in RFC 9562, which starts with the creation time in milliseconds so that IDs sort in creation order, a good fit for database keys.
+
+```text
+26ca74b3-23ba-4680-a2cd-965a3ec10af8    version 4
+01a23bc6-9600-77b7-b9dd-eb61c503c9de    version 7, made at 2026-12-03T12:00:00Z
+```
+
 ## Run locally
 
 Requires Node.js 24 or newer.
@@ -127,10 +136,6 @@ The site is built for `https://<owner>.github.io/devtools/`; for a different rep
 | `npm run check` | Lint, typecheck, test and build, as CI does |
 
 Each tool is a module of pure functions in `src/tools/` with its tests next to it, plus a small React component (`JsonTool.tsx` and so on). See [CONTRIBUTING.md](CONTRIBUTING.md) and [CHANGELOG.md](CHANGELOG.md).
-
-## Roadmap
-
-- UUID v4 and v7 generator
 
 ## License
 
