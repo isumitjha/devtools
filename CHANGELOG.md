@@ -4,6 +4,8 @@ Notable changes to this project. The format follows [Keep a Changelog](https://k
 
 ## [Unreleased]
 
+## [0.2.0]
+
 ### Added
 
 - Timestamp converter: Unix seconds, milliseconds, microseconds or nanoseconds and ISO 8601 dates, shown in UTC and any time zone.
@@ -22,5 +24,6 @@ Notable changes to this project. The format follows [Keep a Changelog](https://k
 - Light and dark themes that follow the system setting, keyboard navigation, screen reader announcements of results and errors, and a layout for small screens.
 - Deployment to GitHub Pages on every push to `main`.
 
-[Unreleased]: https://github.com/isumitjha/devtools/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/isumitjha/devtools/compare/v0.2.0...HEAD
+[0.2.0]: https://github.com/isumitjha/devtools/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/isumitjha/devtools/releases/tag/v0.1.0
